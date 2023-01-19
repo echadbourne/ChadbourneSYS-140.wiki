@@ -20,3 +20,20 @@ For the non-decimal bases, you can multiply each number by what their place in t
 
 Part 2:
 	So for this article, it really felt like a light went on in my head. Understanding how number systems in general work really helped my understanding of how bases relate and how they work, because last semester nobody really spelled out how this is supposed to work, and how you are supposed to convert it back once it is converted. Yet we still needed to know and understand it. Seeing it explained the way it was, then rewording it into my own words really helped me. I got to the paragraph that explained that, and went “Oooooohh okay! That makes sense!” and after that I could run through the examples pretty easily.
+
+**Article 2:** [Hexadecimal Notation](https://medium.com/coderscorner/hexadecimal-notation-c696eb32328a)
+
+Part 1:
+This article explained how Hexadecimal, or a number system in base 16, works. Symbols for this number system include numbers 0-9, and also the letters A-F which represent the numbers 10-15. The letter symbols can be written in either uppercase or lowercase, and coding languages like Java or C use the symbol 0X or 0X in front of the number to show that it is a hexadecimal number
+The article also went over how to convert a hexadecimal number to binary. The way it seemed to work was you separate the symbols of the number out, convert them individually to binary, then put them back together into one long string. The example below shows how to convert the number 0X39A7F8 into the binary number 001110011010011111111000.
+
+![](https://miro.medium.com/max/720/1*dpt7fKLvFdBAdoMZDADNIQ.webp)
+
+A similar method can be used to convert a binary number to hexadecimal. You would just have to group the numbers into groups of 4, and if the number of symbols is not divisible by 4 you can add 0s as padding to the left. An example of this is shown below.
+
+![](https://miro.medium.com/max/720/1*lBAsqcVizaGEKtzOcZOMow.webp)
+
+This was a little confusing to me, but made more sense when I worked through it in my head.
+
+Part 2: 
+	This was pretty straightforward in relation to the article I already read, however I was at first confused with the section regarding converting a binary number to hexadecimal. Once I actually worked through the problem in my head, it made more sense. Considering this information is similar to that of the article before, It was not super groundbreaking to me, but still useful nonetheless.

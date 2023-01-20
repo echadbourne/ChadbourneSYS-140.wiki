@@ -37,3 +37,17 @@ This was a little confusing to me, but made more sense when I worked through it 
 
 Part 2: 
 	This was pretty straightforward in relation to the article I already read, however I was at first confused with the section regarding converting a binary number to hexadecimal. Once I actually worked through the problem in my head, it made more sense. Considering this information is similar to that of the article before, It was not super groundbreaking to me, but still useful nonetheless.
+
+Article 3: [Signed and Unsigned Numbers](https://medium.com/coderscorner/signed-and-unsigned-numbers-c8cdc54bff87)
+
+The article introduces the idea of signed and unsigned numbers. A binary number has a most significant bit and a least significant bit, as shown by the photo below:
+
+![](https://miro.medium.com/max/1382/1*lf8t9fZm_9D6frvaLNXdUA.webp)
+
+The most significant bit is called the sign bit, and the way I understand it is if the sign bit is 1 the overall number is negative, and when it is 0 the overall number is positive (therefore the example above would be positive). This is called two’s complement encoding.
+
+A “word” is a binary number that can hold a certain amount of information. The binary number above is an example of a 32 bit word. Zero extension is adding more zeros to the left of a binary number to make it a different size word. For example if we wanted to turn a 16-bit word into a 32-bit word, we would just add 16 zeros to the left of it. To convert a signed number (or a two’s complement number) with a certain amount of bits to one with more bits, you can invert every bit of the number to its opposite (0s to 1s, 1s to 0s) and add 1 to the result, then do the zero extension mentioned above to convert it to a different bit size. (I don’t totally understand this???)
+
+
+Part 2:
+At first the concept of a “word” was really confusing to me. Then I started to explain it to some of my friends out loud, who are not in the ITS division, and it really helped me understand it better. It sounded simpler when I spoke it out loud. I had also never heard of two’s complement encoding, and again when I explained it to my friends, it suddenly made more sense and seemed really simple. I still don’t know that I totally understand two’s complement encoding, but it makes more sense to me than nothing. 

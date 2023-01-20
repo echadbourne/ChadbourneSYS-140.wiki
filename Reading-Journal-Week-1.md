@@ -51,3 +51,12 @@ A “word” is a binary number that can hold a certain amount of information. T
 
 Part 2:
 At first the concept of a “word” was really confusing to me. Then I started to explain it to some of my friends out loud, who are not in the ITS division, and it really helped me understand it better. It sounded simpler when I spoke it out loud. I had also never heard of two’s complement encoding, and again when I explained it to my friends, it suddenly made more sense and seemed really simple. I still don’t know that I totally understand two’s complement encoding, but it makes more sense to me than nothing. 
+
+Video: [Binary Numbers and Base Systems As Fast As Possible](https://www.youtube.com/watch?v=LpuPe81bc2w)
+
+Part 1:
+Positional Notation is using the same symbols over and over again to represent larger numbers. All of the bases work with the same Positional Notation principle, as soon as you run out of symbols on the right, you add a one on the left, and go from there (until you run out of symbols again, in which case you repeat the step already mentioned). Alphanumeric is using letters as symbols in place of numbers that are two digits in the decimal system. For example, A=10 and B=11. This is often done in base 16.
+
+Part 2:
+All of the information about how number systems and bases work was pretty straightforward and a repeat of what was said in the first article, however it was nice to see some of the visualizations that were used in the video in addition to what I had seen before.
+I had no idea that the numbers and characters in links actually represented a number. It makes sense now, but it was something I had never thought of before.

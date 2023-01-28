@@ -6,11 +6,11 @@ Processor Terms Definitions:
 
 2. Clocking
 
-3. ALU
+3. ALU - Arithmetic Logic Unit, responsible for the logic comparisons and calculations of the computer.
 
-4. Busses
+4. Busses - Electronic lines that carry 1s and 0s throughout the processor. Number of lines is equal to the word size. Can be internal or external.
 
-5. Pipelines
+5. Pipelines - Separate groups of internal busses that operate simultaneously.
 
 6. Graphics Processing Unit (GPU)
 
@@ -20,9 +20,18 @@ Processor Terms Definitions:
 
 Processor Reading Notes:
 
-Part 1: Processor Overview
+Part 1: Processor Overview:
 The processor, also called a central processing unit (CPU) or a microprocessor, is the main portion of the motherboard and is responsible for performing calculations, executing instructions, and coordinating input and output. It is aided by electronic chips that are made to exact specifications. A processor is pictured below.
 
 ![image](https://user-images.githubusercontent.com/122904467/215227522-fb8bd8fd-48ca-42a3-bb5d-b962c1a9a1fb.png)
 
-Part 2: Processor Basics
+Part 2: Processor Basics:
+Processors come in multiple speeds, which are measured in gigahertz (GHz). Hertz is a measure of cycles per second, so one cycle per second is equal to one hertz. Buses are electronic lines in the processor that move around the data that the computer is using or computing. There are internal bus lines that move information around in the computer, and external lines that move information outside of the computer to be put somewhere else. Other parts of the processor are the ALU, control unit, registers, and I/O unit. The ALU is the arithmetic logic unit, which makes logical comparisons and does calculations for the computer. The control unit coordinates things in the processor, and the registers store bits to be processed. The I/O unit is responsible for data entering and exiting the processor. 
+More bus lines mean the computer can move information faster. Below is an example of how the different amount of busses (like lanes on a road) can affect speed.
+
+![image](https://user-images.githubusercontent.com/122904467/215229652-a2910e49-3cea-47e4-a6eb-8ef33837d4d8.png)
+
+Pipelines are groups of busses that are running at the same time. Different pipelines can do different things. For example, if a computer is trying to upload a photo in one application and send a letter in another, the information would be traveling in different pipelines. 
+
+Part 3: Cache: 
+

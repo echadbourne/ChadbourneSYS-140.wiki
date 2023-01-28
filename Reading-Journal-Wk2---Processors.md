@@ -2,7 +2,7 @@ Assignment Submission Link: https://docs.google.com/document/d/1EQUa3cov1oj8WAGD
 
 Processor Terms Definitions:
 
-1. Cache
+1. Cache - A fast type of memory designed to increase the speed of the processor by holding information readily available. 
 
 2. Clocking
 
@@ -34,4 +34,6 @@ More bus lines mean the computer can move information faster. Below is an exampl
 Pipelines are groups of busses that are running at the same time. Different pipelines can do different things. For example, if a computer is trying to upload a photo in one application and send a letter in another, the information would be traveling in different pipelines. 
 
 Part 3: Cache: 
+Cache memory is a type of memory designed to optimize the processor by holding short term information and constantly supplying it. There are 3 types of cache, L1, L2, and L3. L1 is integrated into the CPU, L2 is in the packaging but not in the CPU (on-die), and L3 is usually found in more powerful processors and is either in the housing or on the motherboard. Generally the more cache a system has the better it performs, but performance could also be related to the cache controller (the chip that manages the cache), system design, speed of the processor, and hard drive space. The image shows the hierarchy of data access (where it looks first for information).
 
+![image](https://user-images.githubusercontent.com/122904467/215230744-e51d8bf2-0410-4b49-a3d4-6836072adc85.png)

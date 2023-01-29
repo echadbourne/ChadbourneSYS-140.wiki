@@ -16,7 +16,7 @@ Processor Terms Definitions:
 
 7. Processor Cooling - Refers to preventing the processor from overheating while working and possibly damaging itself. Can be achieved through a variety of passive or active methods, the most common being heat sinks and fans.
 
-8. Chipsets
+8. Chipsets - One or more chips on the motherboard that work with the processor to perform certain functions of the computer, like memory and capacity of the motherboard
 
 Processor Reading Notes:
 
@@ -51,3 +51,6 @@ Part 6: Processor Cooling:A processor can easily overheat while working and need
 ![image](https://user-images.githubusercontent.com/122904467/215355086-d6956035-7044-4631-8fe9-ed2d6e67aa91.png)
 
 Part 7: Chipsets:
+Chipsets are important chips on the motherboard that work with the processor to perform other functions for the computer. They are often located near the processor, like in the image below, and commonly have a heat sink on them. They also are usually specific to the processor being used.
+
+![image](https://user-images.githubusercontent.com/122904467/215355456-9e176f13-cf02-4c8d-9cb6-305f26d512f1.png)

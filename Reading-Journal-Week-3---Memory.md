@@ -11,5 +11,14 @@ My Response:
  - The information in this section is important because one needs to understand how memory works in a computer to know how to make it as efficient as possible when building a computer. In addition, knowing how memory works in conjunction with the rest of the motherboard is important for diagnosing potential problems with a device.
 
 **Memory Module Types**
+ - This section is about the different types of DRAM available for computers. The memory chips that a computer can support is determined by the chipset that it has, as the chipset controls the “...local bus, memory, DMA, interrupts, and cache memory” (paragraph 2 of section “Planning Memory Installation - Memory Module Types”). The different types of DRAM are SDRAM, DDR, DDR2, DDR3, DDR3L, DDR4, DDR4L, and Rambus DRAM. The differences between each type are outlined in the table below:
+
+![image](https://user-images.githubusercontent.com/122904467/216726536-fa6a5798-aa0b-491e-b27c-5f015a320906.png)
+
+My Response: 
+ - Aside from their physical differences, and the fact that some are just better than others, I don’t totally understand the differences between the various DRAM types. The differences are only sort of explained, so I would love to know the practical differences in DRAM types and what different types are good for.
+ - I had a hard time understanding this section because of all of the acronyms for everything, it was hard to keep track. I hope that when we go over this in class it will all make more sense.
+
+**Memory Features**
  - []
 

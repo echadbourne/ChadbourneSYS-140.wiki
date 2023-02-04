@@ -20,5 +20,11 @@ My Response:
  - I had a hard time understanding this section because of all of the acronyms for everything, it was hard to keep track. I hope that when we go over this in class it will all make more sense.
 
 **Memory Features**
- - []
+ - This module was about the various features that come with memory modules. There are a number of error correcting features, like parity or error correcting code (ECC), that can come with a memory module, in addition to buffered and unbuffered memory, serial presence detect (SPD), single and dual sided styles, deal voltage memory, and extreme memory profile (XMP). Regarding what motherboards can support for features, the textbook states: “Keep in mind that some motherboards might support both non-parity and ECC (error correcting code) or might require a certain feature such as SPD.” Memory modules can also use more than one category of features. The definitions of the features are listed in the tables from the textbook below for reference
 
+![image](https://user-images.githubusercontent.com/122904467/216789639-ce5432ee-966d-4962-9ec4-5d39d0167ce3.png)
+
+![image](https://user-images.githubusercontent.com/122904467/216789647-94dbe928-5e5a-4d85-ae43-6c5d60d5066e.png)
+
+My Response:
+ - Understanding that there are different features for memory makes sense to me. Some of the features seemed to be pretty straightforward, like how parity works. Initially, I didn’t understand why buffered memory was used in higher end computers instead of unbuffered memory, however upon reading through the tables again that makes more sense. I believe that is because buffered memory is more accurate.

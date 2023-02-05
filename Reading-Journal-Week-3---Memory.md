@@ -36,7 +36,11 @@ My Response:
  - The definitions of virtual memory and swap files makes sense to me, but from here I don’t understand how this works. I think I would almost have to “see” this in action, or have it explained step-by-step for a better understanding of how this works in actuality.
 
 **Monitoring Memory Usage in Windows**
- - []
+ - This section contains the instructions for bringing up and looking at the memory usage in Windows 7, 8, and 10. In either of the “Task Manager” applications (different between 7 and 8 or 10) you would look at the performance tab to view the memory usage. The table below shows what each of the numbers mean in the Windows 10 task manager. 
+
+![image](https://user-images.githubusercontent.com/122904467/216840424-928d9d83-0bbc-4e42-a2b8-59489bb33bb1.png)
 
 My Response:
- - []
+ - We used the Windows 10 Task Manager just the other day in a lab, so I’ve seen how to do it before. We did not specifically look at the “memory” tab in the application, so I decided to record the table of what each thing means for future reference. I don’t totally understand the “paged” thing, but I am hoping that when we go over it in class (since this is also related to the section before that I don’t understand) it will make more sense.
+
+**Flash Memory**

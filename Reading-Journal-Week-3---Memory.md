@@ -28,3 +28,15 @@ My Response:
 
 My Response:
  - Understanding that there are different features for memory makes sense to me. Some of the features seemed to be pretty straightforward, like how parity works. Initially, I didn’t understand why buffered memory was used in higher end computers instead of unbuffered memory, however upon reading through the tables again that makes more sense. I believe that is because buffered memory is more accurate.
+
+**Windows Disk Caching**
+ - []
+
+My Response:
+ - []
+
+**Monitoring Memory Usage in Windows**
+ - []
+
+My Response:
+ - []

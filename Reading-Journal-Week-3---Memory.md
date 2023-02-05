@@ -30,10 +30,10 @@ My Response:
  - Understanding that there are different features for memory makes sense to me. Some of the features seemed to be pretty straightforward, like how parity works. Initially, I didn’t understand why buffered memory was used in higher end computers instead of unbuffered memory, however upon reading through the tables again that makes more sense. I believe that is because buffered memory is more accurate.
 
 **Windows Disk Caching**
- - []
+ - This section was mostly about virtual memory and swap files. Virtual memory is a method of using hard drive space as RAM for applications. It is dynamic, and changes based on the demand from applications, which can be altered based on application size and how many applications are in use. A swap file is the chunk of the hard drive that is used by applications as RAM, and can be altered manually. It is best to allocate a large chunk of hard disk space to the swap file. When an application is in use a section of virtual memory is allocated to it??? I don’t understand the rest of this. I did my best to explain what I do understand though.
 
 My Response:
- - []
+ - The definitions of virtual memory and swap files makes sense to me, but from here I don’t understand how this works. I think I would almost have to “see” this in action, or have it explained step-by-step for a better understanding of how this works in actuality.
 
 **Monitoring Memory Usage in Windows**
  - []

@@ -44,3 +44,7 @@ My Response:
  - We used the Windows 10 Task Manager just the other day in a lab, so I’ve seen how to do it before. We did not specifically look at the “memory” tab in the application, so I decided to record the table of what each thing means for future reference. I don’t totally understand the “paged” thing, but I am hoping that when we go over it in class (since this is also related to the section before that I don’t understand) it will make more sense.
 
 **Flash Memory**
+ - Flash Memory is a type of memory that can hold data when the computer is off - it does not need power thus it is nonvolatile. Examples of flash memory include flash drives and SD cards. Uses for flash memory include: “PCs use flash memory as a replacement for the BIOS chip. Network devices, smartphones, and tablets use flash memory to store the operating system and instructions. Some tablets can use external flash media for storage. Digital cameras use flash memory to store pictures; scanners use flash memory to store images; printers use flash memory to store fonts.” (Schmidt, Flash Memory Section, Paragraph 1)
+
+My Response: 
+ - There was nothing new to me in this section, I have used flash drives and SD cards before so I know the basics of how they work. I did want to record the different uses for flash memory though because I figured it might be useful in the future.

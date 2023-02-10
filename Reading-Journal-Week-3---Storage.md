@@ -11,7 +11,7 @@ My Response:
  - I had no idea that they came in so many different sizes. I would love to see a hard drive inside a laptop, since they have to be so small. What kind of storage is used in phones? Hard drives would be too big. Also, I wonder what type of storage device a hard drive is; is it magnetic? How does that work?
 
 **SSD Overview:**
- - []
+ - A Solid State Drive (SSD) is a type of memory device that uses DRAM or flash memory in place of hard drives. They most commonly use flash memory because they are quieter, faster, and more reliable. There are also Hybrid Solid State Drives (SSHD) which use both flash memory and hard drives. Data is written differently on SSDs than hard drives, involving erasing and moving data to make room for writing data. Write amplification is the minimum amount of data that needs to be erased for a write request to happen. Wear leveling is a method used for erasing that data, but it uses all of the memory blocks instead of just one repeatedly. 
 
 My Response:
- - []
+ - The basic concept of SSDs make sense to me, and how they are different from hard drives. I feel that these are more likely used in smaller and lighter devices than hard drives are. In terms of my understanding, the overview of SSDs and SSHD makes sense, but the erasing and moving and writing of data does not. I tried to reword some of the terms to make more sense to me but it only helped a little.

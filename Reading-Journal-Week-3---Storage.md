@@ -9,3 +9,9 @@ My Response:
 
 My Response:
  - I had no idea that they came in so many different sizes. I would love to see a hard drive inside a laptop, since they have to be so small. What kind of storage is used in phones? Hard drives would be too big. Also, I wonder what type of storage device a hard drive is; is it magnetic? How does that work?
+
+**SSD Overview:**
+ - []
+
+My Response:
+ - []

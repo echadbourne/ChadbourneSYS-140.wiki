@@ -25,3 +25,21 @@ My Response:
 
 My Response:
  - The first thing that came to my mind when I saw the image of the parallel architecture was the GPIO pins in the raspberry pi, which can use wiring like you see in the parallel image to run things from the GPIO pins. They look really similar, but I don’t think they are the same, however I wanted to mention it anyway. In addition, it seems counter-intuitive to me that the serial architecture would be better, since in my mind moving multiple bits of data at the same time would be faster, so I would love to know more about how that works.
+
+**Hard Drive Preparation Definitions:**
+ - A cluster is made up of sectors, and is the smallest amount of space that is reserved for a single file on the hard drive. An image below shows sectors and clusters. A sector is the smallest amount of storage space that is possible on a platter or disk. It holds 512 bytes of data. A cylinder is a “corresponding track on all surfaces of a hard drive” (Magnetic Hard Drive Geometry Paragraph 4) and is illustrated in the second image below.
+
+![image](https://user-images.githubusercontent.com/122904467/218518824-c7bcc511-e009-4678-a5d1-7545c0bac58e.png)
+
+![image](https://user-images.githubusercontent.com/122904467/218518932-5753b5b4-74f9-4887-b517-88a8b5db3ad9.png)
+
+My Response:
+ - I had to do some searching because I could not find the definitions of the requested terms in the section that was indicated, but I was able to find them in the end. I feel like these things will make more sense when I look at a physical hard drive in person, because right now they feel a little abstract.
+
+**Fault Tolerance:**
+ - Fault tolerance is “The ability to continue functioning  after a hardware or software failure.” In most computers this is achieved through a RAID array configuration of the hard drives. There are different levels of RAID array used for different things, which can be seen in the table below.
+
+![image](https://user-images.githubusercontent.com/122904467/218521236-a20d4ee5-0861-4175-a017-eb190ad7b0b5.png)
+
+My Response:
+ - It is not clear to me if this is something that is done in all or most computers or if this is just optional and something the user sets up on their own. It does seem that a computer has to be capable of a RAID array before it can be configured though.

@@ -13,3 +13,19 @@ Summary:
 
 My Response:
  - I also feel like I understand this concept. I know it is not quite the same but I back up my whole computer to an external hard drive when I can, in case something happens to my computer. And it saved me once. My last laptop had the logic board go very quickly, but I had been backing it up before that happened, and I was able to restore all of my files from the old computer onto the new one when I got it.
+
+**Managing Services and Applications**
+
+Summary:
+ - The services available in the Services and Applications section varies depending on the specific computer and what is loaded onto the computer. A service is "... an application that can be started using this window or configured to that is started with the computer boots." (Paragraph 1). You can click this option to view the services, and double click to find the properties and control the service (starting, stopping, etc.) however you do need admin privileges for this. You can also use the "recovery" tab to see what happened if a service fails.
+
+My Response:
+ - This seems pretty straightforward to me again, its just a way to check if something went wrong with the computer (specifically with the services) and work on a fix for it going forward.
+
+**Overview of the Windows Boot Process**
+
+Summary:
+ - []
+
+My Response:
+ - []

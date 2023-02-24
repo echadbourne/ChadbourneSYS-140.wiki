@@ -25,7 +25,9 @@ My Response:
 **Overview of the Windows Boot Process**
 
 Summary:
- - []
+ - Windows can be booted in many different ways using many different methods, all of which are shown in the table below. The system volume is the partition of the drive that contains the files for loading the operating system. The boot volume is the partition/logical drive where the actual files for the OS are located. These can be on the same partition. The files in the operating system that allow the computer to boot are called the system files.
+
+![image](https://user-images.githubusercontent.com/122904467/221313400-afea342c-017a-44be-be34-261a83ab75c6.png)
 
 My Response:
- - []
+ - I remember booting a Kali live operating system to one of the lab computers last semester. I find it interesting that there are so many different ways to boot a computer to an operating system, especially the "Netboot" that Apple Macs can do.

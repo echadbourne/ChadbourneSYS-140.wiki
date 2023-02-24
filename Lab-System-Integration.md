@@ -6,6 +6,7 @@ Useful Information:
 
 Problems:
  - No problems with the lab, however I was not feeling well when I completed the beginning of it, so the quality may not be as good.
+ - I had some difficulty knowing what was the best option for the PC I was making when the parts did not line up exactly as expected, but I did the best I could.
 
 Other:
  - N/A

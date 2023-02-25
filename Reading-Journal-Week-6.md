@@ -35,10 +35,10 @@ My Response:
 **Recovery Console**
 
 Summary:
- - []
+ - The Windows Recovery Environment (WinRE) is accessed by selecting the "repair your computer" option when booting the device from a Windows installation DVD and is used to aid in repairing the device. If an install does not go well you can use the "System Restore" option to try the installation again or try and fix it another way. This is similar to the "Last Known Good Configuration" option outlined in the next section. Restore points for this utility are often created weekly or when the computer updates. 
 
 My Response:
- - []
+ - Once more, this "system restore" thing seems similar to restoring from an external hard drive like I have done before. I like that the system created a save point whenever it updates (since I know updates can cause problems) and I have made note of the fact that this feature is turned off by default.
 
 **Advanced Boot Options/Startup Settings Menu**
 

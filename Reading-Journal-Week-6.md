@@ -43,7 +43,7 @@ My Response:
 **Advanced Boot Options/Startup Settings Menu**
 
 Summary:
- - []
+ - The Advanced boot option menu is used to troubleshoot Windows when it does not boot properly. Common tools that are used are Last Known Good Configuration, Safe Mode, Windows Recovery Environment, and Startup Repair. Last Known Good Configuration is self explanatory and boots the computer to the last configuration that worked, erasing all configuration changes since then. Safe Mode is a way of booting just the core parts of the operating system so that you can see what may be causing the problem and fix it. It does not load user profiles or software that usually starts up when the computer normally boots. Tools for the computer will vary based on operating system. 
 
 My Response:
- - []
+ - I can see how Safe Mode would be an effective way to troubleshoot a problem with a computer that is not running properly, because you can see all of the stuff it would normally be running and check if anything there is causing problems when it boots normally. Last Known Good Configuration makes total sense to me because its like restoring from a save point. You might lose some config stuff, but maybe that is what was causing the issue anyway.

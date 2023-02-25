@@ -31,3 +31,19 @@ Summary:
 
 My Response:
  - I remember booting a Kali live operating system to one of the lab computers last semester. I find it interesting that there are so many different ways to boot a computer to an operating system, especially the "Netboot" that Apple Macs can do.
+
+**Recovery Console**
+
+Summary:
+ - []
+
+My Response:
+ - []
+
+**Advanced Boot Options/Startup Settings Menu**
+
+Summary:
+ - []
+
+My Response:
+ - []

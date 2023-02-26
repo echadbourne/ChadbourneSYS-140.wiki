@@ -47,3 +47,19 @@ Summary:
 
 My Response:
  - I can see how Safe Mode would be an effective way to troubleshoot a problem with a computer that is not running properly, because you can see all of the stuff it would normally be running and check if anything there is causing problems when it boots normally. Last Known Good Configuration makes total sense to me because its like restoring from a save point. You might lose some config stuff, but maybe that is what was causing the issue anyway.
+
+**System Config Utility**
+
+Summary:
+ - A utility used to troubleshoot problems with the startup of Windows by disabling services or programs that work during startup either one at a time or in chunks. It can only be used by an administrator. There are three options that you can use, normal startup, diagnostic startup, and selective startup. Diagnostic boots to safe mode, and selective startup allows you to narrow down where the issue is occurring.  The Boot tab allows you to control booting settings on the computer. The Services and Startup tabes can be used to disable services that work on startup that may be causing problems. 
+
+My Response:
+ - I can see how using this would be a good way to narrow down where a problem is occurring, because you can disable certain applications that work on startup that might be causing problems, and you can figure out where to go from there.
+
+**Task Manager**
+
+Summary:
+ - This is a utility that shows all of the applications that are running, as well as other system data like memory usage and processor details. It can be used to shut down an application that has stopped responding, and gives a good visual overview of what the computer is doing at the time. 
+
+My Response:
+ - I am most familiar with this utility because we have used it in class, and I have heard friends mentioning using it to shut down applications that won't close otherwise or are being a problem. I feel like this utility is the most accessible of all of the ones we have gone over, because I don't think you need to have admin privileges to access it (although I may be wrong) and it is relatively easy to understand and use.

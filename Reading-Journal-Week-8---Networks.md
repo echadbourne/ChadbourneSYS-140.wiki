@@ -17,3 +17,23 @@ Summary:
 
 My Response:
  - Once again, most of this I already knew, but I had not seen the Extended Star topology or the Hierarchical topology before. Knowing how networks in general work, those two extra ones make sense to me, they just had not been given a specific name before. I would love to know in what situations those two topologies are used.
+
+**OSI Model**
+
+Summary:
+ - The OSI (Open Systems Interconnect) Model is a standard used for connecting devices and transferring information on a network. It is composed of 7 layers, which from the bottom up are physical, data link, network, transmission, session, presentation, application (Which can be remembered with the mnemonic Active People Seldom Take Naps During Parties). Each layer adds a header of information to the data as it enters the network, and when a computer receives this data it strips away these headers as the data comes up out of the network again. The attached table further explains each of the layers
+
+![image](https://user-images.githubusercontent.com/122904467/226127297-105ab712-3eb2-4d15-865b-c171efa29891.png)
+
+My Response:
+ - I am very familiar with the OSI model, but I still have some issues completely grasping it. As such, I really liked the mnemonic that this chapter introduced. I had heard others before, but I am going to try and really remember this one because I think it will help me. In addition, I liked how the table explained each of the layers, because hearing many different explanations helps me understand the concept better. 
+
+**TCP/IP Model**
+
+Summary:
+ - []
+
+[image?]
+
+My Response:
+ - []

@@ -45,3 +45,13 @@ Summary:
 
 My Response:
  - I knew all of the information on the MAC addresses and IPv4 addresses, but it was interesting to learn more about IPv6 since that has not been discussed much in my networking class. I don’t totally understand the link-local address thing that was mentioned, but everything else seems to make sense to me. 
+
+**More IPv4 Addressing**
+
+Summary:
+ - IP address classes A, B, and C are the most commonly used in the common network. The image below shows what portions of each class of IP address are the network ID (The address of the overall network) and which portion of the address is the host ID (specific to each device; is essentially what is leftover from the network ID). The subnet mask indicates what portion of the IP address is the network ID. For example, the default subnet mask of a class A address would be 255.0.0.0, indicating that the first octet of the address is the net ID. Similarly, the default subnet mask for a class B address is 255.255.0.0, indicating that the first 2 octets are the net ID, and the rest is the host ID. Subnet masks can be different from the defaults, and can look like 255.255.254.0, indicating that those bits in any address with this mask are the network ID, and the rest are the host ID.
+
+![image](https://user-images.githubusercontent.com/122904467/226131433-4c294a99-333d-4953-b850-075aa78ae05f.png)
+
+My Response:
+ - It was interesting to see the IP address classes outlined like this, and very helpful. I’m sure we went over the different classes of IPv4 addresses, but I don’t remember it, so this was really useful and felt new to me. I included the graphic because it was a simple way of looking at the different classes of addressing. 

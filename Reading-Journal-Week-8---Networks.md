@@ -31,9 +31,17 @@ My Response:
 **TCP/IP Model**
 
 Summary:
- - []
+ - Similar to the OSI model, the TCP/IP model shows how information travels on a network with respect to TCP/IP protocols, which are the most common protocols used in a network today. This model only has 4 layers, which are from the bottom up network access, internet, transport, and application. The attached table explains each of the layers
 
-[image?]
+![image](https://user-images.githubusercontent.com/122904467/226129587-e1e0dbf3-3859-434f-9653-57329612cbd4.png)
+
+My Response:
+ - To me it seems that this model is like a modified version of the OSI model that we already know and love, with the network access layer being like the physical, data link, and network layer of the OSI model. This model just adds in the bonus of the internet protocols that are used at each later instead of it just being how the information travels through each layer, which is actually really useful and helps to put things into perspective.
+
+**Network Addressing**
+
+Summary:
+ - []
 
 My Response:
  - []

@@ -41,7 +41,7 @@ My Response:
 **Network Addressing**
 
 Summary:
- - []
+ - There are two types of addressing utilized on a network, MAC addresses and IP addresses. MAC addresses are physically assigned to a computer’s Network Interface Card (NIC) and are 48 bits, typically represented by a hexadecimal number. IP addresses can be either IPv4 (IP version 4) or IPv6 (IP version 6). IPv4 is more common at the moment, and is 32 bits, usually shown in dotted decimal notation (like 192.168.10.1). Each portion of the IPv4 address is an 8-bit binary number called an octet. IPv6 is 128 bits in length and is shown in hexadecimal, like the MAC address (ex. fe80::13e:4586:5807:95f7). IP addresses are also grouped into 5 classes, A, B, C, D, and E. These classes will be elaborated on more in the next section. 
 
 My Response:
- - []
+ - I knew all of the information on the MAC addresses and IPv4 addresses, but it was interesting to learn more about IPv6 since that has not been discussed much in my networking class. I don’t totally understand the link-local address thing that was mentioned, but everything else seems to make sense to me. 

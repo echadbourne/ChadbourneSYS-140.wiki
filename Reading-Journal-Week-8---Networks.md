@@ -55,3 +55,13 @@ Summary:
 
 My Response:
  - It was interesting to see the IP address classes outlined like this, and very helpful. I’m sure we went over the different classes of IPv4 addresses, but I don’t remember it, so this was really useful and felt new to me. I included the graphic because it was a simple way of looking at the different classes of addressing. 
+
+**Network Troubleshooting**
+
+Summary:
+ - You can use the `ping` command to check the connectivity of various devices on a network, such as two devices in the same LAN, two devices on different but connected LANs, and the DNS server of a website (if the IP address for the website works, but the website name doesn’t then you have a problem with the DNS server). Using the `ping` command this way helps to isolate problems in a network. The command `ipconfig` for windows and `ifconfig` for linux is used to view the ip configuration of a device. `ipconfig /all` is used for also viewing MAC addresses. The command `tracert` is used to view the path of a data packet through a network, and can be used to find problems that occur in a larger network (where does it stop?) along with the network latency. `nslookup` is used for viewing the IP addresses of domain names. The `net` command is used for managing various network things, and can be followed by any of the things in the table below. 
+
+![image](https://user-images.githubusercontent.com/122904467/226341521-afd52696-931f-40db-8625-49c68399f6d3.png)
+
+My Response:
+ - Most of these commands I have used before, however the `net` command and the stuff that follows it was new to me, which is why I included the table for future reference. We have not had to set up a network with a command line interface yet, as we have been building the topologies of the networks virtually instead. It is also nice to have all of these commands in one place for future reference. 

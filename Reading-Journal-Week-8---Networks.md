@@ -1,3 +1,16 @@
+_**Homework**_
+
+How would you classify Champlain's network (for example, is it a PAN, LAN, or WAN)? Justify your answer.
+ - It is too small to be a PAN, which is just the connection between a computer and various directly connected devices like keyboard and mouse. A LAN would be a collection of devices in classrooms connected to a common area’s router, like Juniper or another area router. Therefore, I think that Champlain’s network is a MAN or Metropolitan Area Network, because it is connecting various different LANs across the campus. 
+
+Between the OSI and TCP/IP Model, which one seems more useful for describing networks? Justify your answer.
+ - I think the OSI model is more useful for describing networks because it gives a name for each theoretical layer that data has to go through. In addition, certain devices only operate at a certain layer of the model, and different types of information are used or added to a header at each layer. The TCP/IP model is good too, but it relies on the extra context of TCP/IP protocols, while the OSI model can stand by itself. 
+
+Suppose a colleague came to you and said that they could not connect to a website. How might you use some or all of the network tools from this chapter to diagnose the problem?
+ - I would use the `ping` command on the colleague’s computer to ping the website IP address and website name. If the ping to the IP address worked and the name didn't, I would know that the problem is with the DNS server and work from there. If neither worked, then it is likely a problem with the network. From there I can ping something else in the same LAN as the DNS server. If that was successful, I know that the problem is with the connection to the DNS server and will have isolated it. If it is not, I can ping another device in the same LAN as the original computer. If that works then the problem is with the connection between the LANs or with the other LAN, and I can work from there. If it doesn't work then I can use the ping command with other devices in the same LAN as the colleague’s computer to isolate the problem. Instead, I could also use the `tracert` command to find where the problem is occuring and work from there. Essentially, I would use some combination of the `ping` and `tracert` commands to determine where the problem is occurring in the network (Assuming the problem is even with the network - it could be just the computer, which I would check first before doing all of that).
+
+_**Reading Notes**_
+
 **Networking Overview**
 
 Summary:

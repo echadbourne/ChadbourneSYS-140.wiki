@@ -21,3 +21,11 @@ Summary:
 
 My Response:
  - It was nice to have all of this explained in a straightforward manner. I understood the basics of how a command prompt works, but having directories and root directories explained to me in this way has aided in my overall understanding of how to use a command prompt.
+
+**Moving Around from a Command Prompt**
+
+Summary:
+ - The easiest way to change directories is to use the “change directories” command, `cd`. You can follow the `cd` command with the directory you want to move to, and if you want to back out you type `cd. .` to go back one level. You put a backslash between the top directory and subdirectories, but not between the cd and the first directory, like so: `cd Test1\Sub2`.
+
+My Response:
+ - I think we have used the `cd` command in class before, but it was interesting to learn how you can use it to navigate between directories on the computer, both forwards and back. This seems like it would be a really useful, really basic command to know. 

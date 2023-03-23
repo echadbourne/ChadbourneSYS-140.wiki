@@ -29,3 +29,11 @@ Summary:
 
 My Response:
  - I think we have used the `cd` command in class before, but it was interesting to learn how you can use it to navigate between directories on the computer, both forwards and back. This seems like it would be a really useful, really basic command to know. 
+
+**The MD and RD Commands**
+
+Summary:
+ - The `md` command is used to make directories, and the `rd` command is used to remove directories. With both commands you can use the full directory path to make or remove a directory, like so: `md F:\classes\cts1133` (you don’t always have to include the `F:`) but with `md` you can just use the name of the new directory, and it will be created in whatever directory you are currently in.
+
+My Response:
+ - Seems like a useful set of commands to know, because it would be the easiest way to make a directory for a new program. I didn’t specifically know of these commands before, but I think they have been mentioned in class before.

@@ -37,3 +37,11 @@ Summary:
 
 My Response:
  - Seems like a useful set of commands to know, because it would be the easiest way to make a directory for a new program. I didn’t specifically know of these commands before, but I think they have been mentioned in class before.
+
+**The DEL and TYPE Commands**
+
+Summary:
+ - The `del` command can be used to delete a file, but not a directory. To use it, you type the command followed by the full filename, like so: `homework1.docx`. You will also want to be in the same directory as the file, or you can use the file’s full directory path. The `type` command allows txt or bat files to be viewed in the command prompt You can also use the `| more` prompt to view a longer file one screen at a time. 
+
+My Response:
+ - These commands are useful for the basic purpose of deleting files, and as the textbook mentions, viewing a “readme.txt” file, all straight from the command prompt, for ease of access for someone trying to troubleshoot a computer.

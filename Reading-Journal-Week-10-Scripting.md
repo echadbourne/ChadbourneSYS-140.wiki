@@ -45,3 +45,11 @@ Summary:
 
 My Response:
  - These commands are useful for the basic purpose of deleting files, and as the textbook mentions, viewing a “readme.txt” file, all straight from the command prompt, for ease of access for someone trying to troubleshoot a computer.
+
+**Copying Files**
+
+Summary:
+ - The `copy` command is used to copy files, and requires the command, the source of the file (including the filename, if the file is in the current directory only the filename is needed) and the destination (if the new file is going in the directory you are currently in, this is not needed). Other functions include `xcopy`, which is for files and directories, and `robocopy`, which is for a directory, all its contents and subdirectories, and attributes.
+
+My Response:
+ - This command seems to be another one of those really useful commands you will want to know because you can use it in so many different situations. It is also nice to know the other commands, for the same reason as `copy`, in addition to helping with backing things up. 

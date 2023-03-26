@@ -2,6 +2,7 @@
 
 Summary:
  - There does not seem to be a section about scripting in the textbook, so I just looked up some information. The internet says that scripting is “primarily used to automate tasks for websites and web applications while using an existing program.” ([Bootcamps](https://www.bestcolleges.com/bootcamps/guides/what-is-scripting/#:~:text=Scripting%20is%20primarily%20used%20to,scripting%20skills%20in%20their%20careers)). This website also says “All scripting is a form of programming, but not all programming is scripting.”
+ - I also found later in the chapter that scripting is also used for files of commands used to automate tasks. 
 
 My Response:
  - I don’t know if I got the right definition here, but to me it seems that scripting is essentially programming. In the context of Windows and Command Prompts, which is what we are reading about in this chapter, I would imagine that scripting refers to what is going on in the background when you run a command in the command prompt.

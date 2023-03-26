@@ -53,3 +53,28 @@ Summary:
 
 My Response:
  - This command seems to be another one of those really useful commands you will want to know because you can use it in so many different situations. It is also nice to know the other commands, for the same reason as `copy`, in addition to helping with backing things up. 
+
+**The Attrib Command**
+
+Summary:
+ - The `attrib` command alters the attributes of a file or directory (it can add, remove, or show these attributes). Attributes include read only, which protects a file from accidental change or deletion, archive indicates files that have changed since last backup, system designates the file a system files and makes it so this file will not show up in directory listings, and hidden hides said file or directory. Usage example: attrib `+r +h Cheryl.txt` this command will make the Cheryl.txt file hidden and read-only. 
+
+My Response:
+ - I can see how this command would be super useful for a variety of reasons, the main one coming to mind being for an administrator who is setting up a device for use by an employee or student and who is safeguarding certain directories from the user so they are on the computer but not able to be damaged.
+
+**Why Learn Commands?**
+
+Summary:
+ - Most Windows problems can be solved by working from a command line; this includes things that Windows has not fixed yet, or are just by default able to be fixed from a command line. In addition, scripts can be written (a set of commands in a file for automation purposes) and saved in a .cmd file to help run things from a command line.
+
+My Response:
+ - I never knew you could write scripts with Windows commands by just saving them in a file together; that is really neat! I can see how that would be a really useful way to automate something you do a lot, or if a computer has a common problem you could save the solution in a script file for future reference.
+
+**Powershell**
+
+Summary:
+ - PowerShell is a tool built in on Windows computers designed to help with the execution of commands and scripts for troubleshooting and computer management purposes. According to the textbook, “every command that you can type from a command window (and a lot more) can be executed from within PowerShell.” (PowerShell section, Chapter 15).
+
+My Response:
+ - This seems like it would have been good to know earlier, but it is nice to know that a tool like this exists just for the people fixing and managing computers. I would love to see this program and understand how it works and how it could help with a problem the computer might be experiencing. 
+

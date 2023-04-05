@@ -10,3 +10,12 @@ Summary:
 My Response:
  - As explained by the textbook, security policies are really important because they are put in place to protect the computers and networks of a business or organization. No matter how small a business is, it is a really good idea to always have some sort of written security policy in case of a conflict or issue. This makes it easier to protect the digital systems of an organization, and in some cases easier to recover in the event of a security breach or attack.
 
+**Physical Security**
+
+Summary:
+ - []
+
+My Response:
+ - []
+
+

@@ -17,3 +17,11 @@ Summary:
 
 My Response:
  - I feel like in many places this type of security is becoming much more well known and better utilized, because people are starting to understand the benefits. The technology is also getting more advanced, and maybe even cheaper/more available. I know that many phones, and now even some laptops use facial recognition as part of their locking and purchasing functions, which is a really cool and frankly very secure way of doing that. 
+
+**Logical/Data Security**
+
+Summary:
+ - []
+
+My Response:
+ - []

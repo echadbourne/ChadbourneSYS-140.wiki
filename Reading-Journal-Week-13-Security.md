@@ -13,9 +13,7 @@ My Response:
 **Physical Security**
 
 Summary:
- - []
+ - Physical security generally consists of physical barriers for protecting information and equipment. Some common methods for physical security include the use of electronic key cards (which can also be combined with ID and smart cards), key fobs, and password security, as well as non-electronic related things such as locked doors, mantraps, computer cages, and cable locks. In addition to general physical security, you will also want to consider implementing multi factor authentication, which is simply the use of two or more ways of verifying one's identity. Common ones include a combination of identification things like fingerprints and IDs. Physical security can also take advantage of biometric technologies like fingerprint or retina scanners, or facial recognition.
 
 My Response:
- - []
-
-
+ - I feel like in many places this type of security is becoming much more well known and better utilized, because people are starting to understand the benefits. The technology is also getting more advanced, and maybe even cheaper/more available. I know that many phones, and now even some laptops use facial recognition as part of their locking and purchasing functions, which is a really cool and frankly very secure way of doing that. 

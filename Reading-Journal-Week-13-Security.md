@@ -29,3 +29,12 @@ Summary:
 
 My Response:
  - A lot of this digital security stuff is not new to me, but it was nice to see it all in one place. Some stuff I knew more about before than others, but everything mentioned here I at least had heard about once. I agree that these are good things to consider when thinking about digital security, however one of the password guidelines could have been better worded. While it is true that a password with just regular dictionary words can be cracked with a dictionary attack, generally if you pick a few regular words, and add on a few random numbers and maybe a special character or two, you have a fairly secure and potentially easy to remember password (or at least easier than the “super secure” random letters and numbers that password protectors always recommend). Do that a few times (and make sure to pick random and hopefully longer words) and you have a number of very secure passwords. Adding in numbers really helps with the dictionary attack style.
+
+**End User Education**
+
+Summary:
+ - []
+
+My Response:
+ - []
+

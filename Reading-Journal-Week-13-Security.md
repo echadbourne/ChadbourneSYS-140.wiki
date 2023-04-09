@@ -33,8 +33,8 @@ My Response:
 **End User Education**
 
 Summary:
- - []
+ - The human is usually the weakest link when it comes to digital security, so users and people who are a part of a business must be educated on what is right and wrong when it comes to digital use and security. Generally, new employees are given the acceptable use policy of the company as part of their training when they first join. In addition, users should be reminded to keep potentially sensitive information private from passerby or a technician remoting into a device (including personal identification information like social security numbers) or any other similar situations, and any incidents with malware should be addressed with training to further educate on whatever caused the problem in the first place (like clicking a suspicious link). It is also important to understand licensing and that it is very bad to pirate software.
 
 My Response:
- - []
+ - This is all stuff that has been gone over before in my cybersecurity classes, but it really is an important thing to remember. User education regularly gets left behind for one reason or another, which can cause some serious security issues later down the road. Having users understand the basics of what is and isn’t acceptable regarding software and just general information and data security (even on the most basic level) can be the one thing between a safe network and the beginnings of a contaminated one. This seems like something someone working with computers and security should always have in the back of their mind. 
 

@@ -21,7 +21,11 @@ My Response:
 **Logical/Digital Security**
 
 Summary:
- - []
+ - There are a number of ways to protect computers and digital data on computers. Some of the ones mentioned in the textbook include using Virtual Private Networks (VPN) to securely connect to the internet, Firewalls for network traffic, antivirus software, user authentication or strong passwords, multi factor authentication, permissions, and disabling unused ports on computers and networking devices (important for network security). In addition, the usage of good and strong passwords is emphasized, and the table below contains some guidelines for creating strong and secure passwords.
+
+![image](https://user-images.githubusercontent.com/122904467/230750814-74ee7f57-bbfc-4f98-9a90-8219a01c9dac.png)
+
+![image](https://user-images.githubusercontent.com/122904467/230750820-dc1e24a5-3afe-4d28-abeb-5b174ef973ae.png)
 
 My Response:
- - []
+ - A lot of this digital security stuff is not new to me, but it was nice to see it all in one place. Some stuff I knew more about before than others, but everything mentioned here I at least had heard about once. I agree that these are good things to consider when thinking about digital security, however one of the password guidelines could have been better worded. While it is true that a password with just regular dictionary words can be cracked with a dictionary attack, generally if you pick a few regular words, and add on a few random numbers and maybe a special character or two, you have a fairly secure and potentially easy to remember password (or at least easier than the “super secure” random letters and numbers that password protectors always recommend). Do that a few times (and make sure to pick random and hopefully longer words) and you have a number of very secure passwords. Adding in numbers really helps with the dictionary attack style.

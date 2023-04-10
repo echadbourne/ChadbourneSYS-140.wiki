@@ -38,3 +38,12 @@ Summary:
 My Response:
  - This is all stuff that has been gone over before in my cybersecurity classes, but it really is an important thing to remember. User education regularly gets left behind for one reason or another, which can cause some serious security issues later down the road. Having users understand the basics of what is and isn’t acceptable regarding software and just general information and data security (even on the most basic level) can be the one thing between a safe network and the beginnings of a contaminated one. This seems like something someone working with computers and security should always have in the back of their mind. 
 
+**Permissions**
+
+Summary:
+ - Share and NTFS Permissions are used to dictate who has what kind of access to a folder and the files within that folder. Simple Share permissions are used on older Windows computers, and provides Full Control (user can do anything to the folder, including take ownership), Change (user can add things and delete things from a folder, as well as read and execute things from the folder), and Read (user can view and execute files and scripts from the folder). NTFS is available for newer Windows computers, and provides more options for sharing files. The options and what they do can be seen in the table below. 
+
+![image](https://user-images.githubusercontent.com/122904467/230903732-87d4c353-c93b-43ca-b958-0d708c543678.png)
+
+My Response:
+ - This section of the chapter emphasizes how important it is to only give the permissions that someone needs, and no more, when sharing files and folders like this. I agree with this wholeheartedly, because it is very important for data and network security to comply with this idea. If you give too many permissions to the wrong person, for the wrong folder, it could severely damage the organization’s data because the wrong thing could get deleted or copied.

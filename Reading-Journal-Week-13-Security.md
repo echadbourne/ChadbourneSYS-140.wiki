@@ -47,3 +47,11 @@ Summary:
 
 My Response:
  - This section of the chapter emphasizes how important it is to only give the permissions that someone needs, and no more, when sharing files and folders like this. I agree with this wholeheartedly, because it is very important for data and network security to comply with this idea. If you give too many permissions to the wrong person, for the wrong folder, it could severely damage the organization’s data because the wrong thing could get deleted or copied.
+
+**Protecting the Operating System and Data**
+
+Summary:
+ - This whole chapter went over different ways to protect the operating system and data. Some (but not all) of the things that were mentioned include using the NTFS file system, making sure everything is up to date, using antivirus software, remember that virtual machines are also susceptible and need their own protection, and disable unused ports. In addition, it is good to keep a backup of the data on a computer. Data should be backed up to an external source, not a separate partition on the regular hard drive (because the whole hard drive could fail). It can be backed up to any number of storage devices, but some common ones are external hard drives, Thumbdrives, CDs and DVDs, and magnetic tape.
+
+My Response:
+ - This was a really good overview of all of the information covered in the chapter so far, and it was nice to see it all in one place. I agree that regular backups of data are really important (I should back up my computer again when I get home) and it was really interesting to see what some of the other common storage devices used for backups are.
